@@ -34,16 +34,17 @@ The report will be shown in the Matlab command window.
 * Inspect the syllable content of the selected audio file.
 * Loop through the syllable content of the file.  
  * The figure displays the sonogram and Gammatone filtered representation of the selected syllable.  
- * The text area shows syllable index and statistics in terms of frequency, time and intensity.
+ * The text area shows syllable index and statistics in terms of frequency, time and intensity.  
+
 ![](https://db.tt/lxeGvvEh)
 
 ### Data sets
 
 **step 4: creating a data set**
-* Create a data set from the audio files.  
-A name for the data set should be specified first.  
+* Create a data set from the audio files. A name for the data set should be specified first.  
 Once created, the data set will appear in the list box.
-* You can refresh the list, delete a selected data set or print the file content of a data set. 
+* You can refresh the list, delete a selected data set or print the file content of a data set.  
+
 ![](https://db.tt/d0y7SXK2)
 
 **step 5: inspecting the acoustic and syllable statistics of the data set**
@@ -55,26 +56,30 @@ Once created, the data set will appear in the list box.
  * syllable duration
  * inter-syllable distance
 * Print a data set report of all data sets.  
-The report will be shown in the Matlab command window.
+The report will be shown in the Matlab command window.  
+
 ![](https://db.tt/RC6nRsaH)
 
 ### Syllable repertoires
 
 **step6: building a repertoire**
 * Build a repertoire. Select the desired number of syllable units first.  
-Once created, the repertoire will appear in the list box.
+Once created, the repertoire will appear in the list box.  
+
 ![](https://db.tt/vdyiDMu6)
 
 **step7: inspecting the repertoire**
 * Show the selected repertoire.
 * Compute the syllable category counts.  
 Select the number of units of the meta-repertoire.  
-The meta-repertoire will be generated from all listed repertoires. 
+The meta-repertoire will be generated from all listed repertoires.  
+
 ![](https://db.tt/64d6hkBw)
 
 **step9: comparing syllable repertoires**
 * Select and compare 2 repertoire (A and B).  
 Their similarity matrix and similarity score will be shown.
 * Select a repertoire (A) and compare it against all listed repertoires.  
-The similarity scores will be shown.
+The similarity scores will be shown.  
+
 ![](https://db.tt/qnMRHtAc)
