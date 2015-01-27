@@ -8,7 +8,7 @@ To run MUPET on your computer you need to have Matlab installed first.
 
 ### Audio files
 
-**_step 0:_ preparing the audio**
+**step 0: preparing the audio**
 * Audio files should be formatted in Waveform Audio File Format (WAV) and ideally have a sampling frequency around 25 kHz.
 * The directory structure of the audio data should be organized in terms of data sets or experiments.  
 For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav`, `recordingA3.wav`) belonging to dataset `experimentA`, and 2 recordings (`recordingB1.wav`, `recordingB2.wav`) belonging to `experimentB`, the directory structure should be as follows:  
@@ -24,13 +24,13 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
 * Select the directory where the audio files are stored. The corresponding path and audio files will be shown in the text field and list box.
 ![](https://db.tt/vskeEUcN)
 
-**step2: processing the files**
+**step 2: processing the files**
 * Process a single file or process all files at once.  
 This will segment the audio file in syllable segments, extract spectral features and compute acoustical information from the syllables. 
 * Print a file report of the selected audio file.  
 The report will be shown in the Matlab command window.
 
-**step3: inspecting the syllables of a file**
+**step 3: inspecting the syllables of a file**
 * Inspect the syllable content of the selected audio file.
 * Loop through the syllable content of the file.  
  * The figure displays the sonogram and Gammatone filtered representation of the selected syllable.  
@@ -39,13 +39,23 @@ The report will be shown in the Matlab command window.
 
 ### Data sets
 
-**step4: creating a data set**
+**step 4: creating a data set**
 * Create a data set from the audio files. A name for the data set should be specified first.
 * Once created, the data set will appear in the list box.
 * You can refresh the list, delete a selected data set or print the file content of a data set. 
 ![](https://db.tt/d0y7SXK2)
 
-**step5: inspecting the acoustic and syllable statistics of the data set**
+**step 5: inspecting the acoustic and syllable statistics of the data set**
+* Inspect and compare the data sets in terms of:
+ * power spectral content
+ * frequency bandwidth
+ * vocalization time
+ * syllable rate
+ * syllable duration
+ * inter-syllable distance
+* Print a data set report of all data sets.  
+The report will be shown in the Matlab command window.
+![](https://db.tt/RC6nRsaH)
 
 ### Syllable repertoires
 
