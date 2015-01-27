@@ -60,13 +60,16 @@ The report will be shown in the Matlab command window.
 ### Syllable repertoires
 
 **step6: building a repertoire**
+* Build a repertoire. Select the desired number of syllable units.
 ![](https://db.tt/vdyiDMu6)
 
 **step7: inspecting the repertoire**
+* Show the selected repertoire.
+* Compute the syllable category counts. Select the number of units of the meta-repertoire.  
+The meta-repertoire will be generated from all listed repertoires. 
 ![](https://db.tt/64d6hkBw)
 
-**step8: computing syllable category counts**
-![](https://db.tt/RC6nRsaH)
-
 **step9: comparing syllable repertoires**
+* Select and compare 2 repertoire (A and B). Their similarity matrix and similarity score will be shown.
+* Select a repertoire (A) and compare it against all listed repertoires. The similarity scores will be shown.
 ![](https://db.tt/qnMRHtAc)
