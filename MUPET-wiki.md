@@ -8,7 +8,7 @@ Here you can find an easy to follow manual that will guide you step-by-step thro
 1. Download MUPET from: 
  1. **Download ZIP** link on [the MUPET github page](https://github.com/mvansegbroeck/mupet), or
  1. git clone https://github.com/mvansegbroeck/mupet.git
-1. Open Matlab and type > mupet
+1. Open Matlab, go to the installed directory and type > mupet
 
 ### Audio files
 
