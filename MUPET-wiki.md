@@ -41,8 +41,8 @@ The report will be shown in the Matlab command window.
 
 **step4: creating a data set**
 * Create a data set from the audio files. A name for the data set should be specified first.
-* Once created, the data set will be listed.
-* You can refresh the data set list, delete a data set or print the file content of a selected data set. 
+* Once created, the data set will appear in the list box.
+* You can refresh the list, delete a selected data set or print the file content of a data set. 
 ![](https://db.tt/d0y7SXK2)
 
 **step5: inspecting the acoustic and syllable statistics of the data set**
