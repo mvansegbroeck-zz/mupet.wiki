@@ -5,7 +5,8 @@ This easy to follow manual will guide you through the different steps of working
 ### Audio files
 
 **step1: selecting the audio files**
-* First you have to select a directory
+* First select the directory . 
+* It is important to organize the directory structure as such that every (sub)directory contains the audio data of the data set of interest. For example:
 
 **step2: processing the files**
 
