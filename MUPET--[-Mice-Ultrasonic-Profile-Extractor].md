@@ -12,6 +12,7 @@ To run MUPET on your computer you need to have Matlab installed.
 * First select the directory . 
 * It is important to organize the directory structure as such that every (sub)directory contains the audio data of the data set of interest. For example:
 
+
 **step2: processing the files**
 
 **step3: inspecting the syllables of a file**
