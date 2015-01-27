@@ -63,7 +63,7 @@ The report will be shown in the Matlab command window.
 ### Syllable repertoires
 
 **step6: building a repertoire**
-* Build a repertoire. Select the desired number of syllable units first.  
+* Build a repertoire. Select the desired number of syllable units first (default: 80).  
 Once created, the repertoire will appear in the list box.  
 
 ![](https://db.tt/vdyiDMu6)
