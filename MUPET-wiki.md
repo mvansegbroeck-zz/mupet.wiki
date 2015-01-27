@@ -15,10 +15,10 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
 `experimentA/`  
 `|--recordingA1.wav`  
 `|--recordingA2.wav`  
-\--`recordingA3.wav`  
+`\--recordingA3.wav`  
 `experimentB/`  
-|--`recordingB1.wav`  
-\--`recordingB2.wav`  
+`|--recordingB1.wav`  
+`\--recordingB2.wav`  
 
 **step 1: selecting the audio files**
 * Select the directory where the audio files are stored. The corresponding path and audio files will be shown in the text field and list box.
