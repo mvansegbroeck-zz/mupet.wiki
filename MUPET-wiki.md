@@ -10,8 +10,7 @@ To run MUPET on your computer you need to have Matlab installed first.
 
 **step 0: preparing the audio**
 * Audio files should be formatted in Waveform Audio File Format (WAV) and ideally have a sampling frequency around 25 kHz.
-* The directory structure of the audio data should be organized in terms of data sets or experiments.
-
+* The directory structure of the audio data should be organized in terms of data sets or experiments.  
 For example, if you have 3 audio recordings (_recordingA1.wav, recordingA2.wav, recordingA3.wav_) belonging to dataset _experimentA_, and 2 recordings (_recordingB1.wav, recordingB2.wav_) belonging to _experimentB_, the directory structure should be as follows:
 _experimentA_/_recordingA1.wav_
 
