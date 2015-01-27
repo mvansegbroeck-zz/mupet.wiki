@@ -25,7 +25,7 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
 ![](https://db.tt/vskeEUcN)
 
 **step2: processing the files**
-* Process a single file or all files at once.  
+* Process a single file or process all files at once.  
 This will segment the audio file in syllable segments, extract spectral features and compute acoustical information from the syllables. 
 
 **step3: inspecting the syllables of a file**
