@@ -5,8 +5,8 @@ Here you can find an easy to follow manual that will guide you step-by-step thro
 ### Installation procedure
 
 1. To run MUPET on your computer you need to have Matlab installed first. 
-1. Download MUPET by: 
- 1. downloading the zip file from [the MUPET github page](https://github.com/mvansegbroeck/mupet), or
+1. Download MUPET from: 
+ 1. **Download ZIP** link on [the MUPET github page](https://github.com/mvansegbroeck/mupet), or
  1. git clone https://github.com/mvansegbroeck/mupet.git
 1. Open Matlab and type > mupet
 
