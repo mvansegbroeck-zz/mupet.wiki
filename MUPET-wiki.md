@@ -40,7 +40,7 @@ The report will be shown in the Matlab command window.
 ### Data sets
 
 **step4: creating a data set**
-* Create a data set from the audio files. A data set name should be specified.
+* Create a data set from the audio files. A name for the data set should be specified first.
 * Once created, the data set will be listed.
 * You can refresh the data set list, delete a data set or print the file content of a selected data set. 
 ![](https://db.tt/d0y7SXK2)
