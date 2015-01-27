@@ -27,12 +27,14 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
 **step2: processing the files**
 * Process a single file or process all files at once.  
 This will segment the audio file in syllable segments, extract spectral features and compute acoustical information from the syllables. 
-* Print a file report of the selected audio file. The report will be shown in the Matlab command window.
+* Print a file report of the selected audio file.  
+The report will be shown in the Matlab command window.
 
 **step3: inspecting the syllables of a file**
 * Inspect the syllable content of the selected audio file.
-* Loop through the syllable content of the file. The figure will shown the sonogram and Gammatone filtered representation of the selected syllable. 
-* The text area will shown the syllable index and statistics in terms of frequency, time and intensity.
+* Loop through the syllable content of the file.  
+The figure will shown the sonogram and Gammatone filtered representation of the selected syllable.  
+The text area will shown the syllable index and statistics in terms of frequency, time and intensity.
 ![](https://db.tt/lxeGvvEh)
 
 ### Data sets
