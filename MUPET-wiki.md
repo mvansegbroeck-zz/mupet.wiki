@@ -13,8 +13,8 @@ To run MUPET on your computer you need to have Matlab installed first.
 * The directory structure of the audio data should be organized in terms of data sets or experiments.  
 For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav`, `recordingA3.wav`) belonging to dataset `experimentA`, and 2 recordings (`recordingB1.wav`, `recordingB2.wav`) belonging to `experimentB`, the directory structure should be as follows:  
 `experimentA/`  
-|--`recordingA1.wav`  
-|--`recordingA2.wav`  
+`|--recordingA1.wav`  
+`|--recordingA2.wav`  
 \--`recordingA3.wav`  
 `experimentB/`  
 |--`recordingB1.wav`  
