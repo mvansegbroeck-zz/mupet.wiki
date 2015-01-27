@@ -1,6 +1,10 @@
 Welcome to the MUPET wiki!
 
-This easy to follow manual will guide you through the different steps of working with MUPET.
+Here you can find an easy to follow manual that will guide you step-by-step through the MUPET tool.
+
+### Installing
+
+To run MUPET on your computer you need to have Matlab installed. 
 
 ### Audio files
 
