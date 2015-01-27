@@ -2,7 +2,7 @@ Welcome to the MUPET wiki!
 
 This easy to follow manual will guide you through the different steps of working with MUPET.
 
-# step1: selecting the audio files
+## step1: selecting the audio files
 
 # step2: processing the files
 
