@@ -60,11 +60,13 @@ The report will be shown in the Matlab command window.
 ### Syllable repertoires
 
 **step6: building a repertoire**
+![](https://db.tt/vdyiDMu6)
 
 **step7: inspecting the repertoire**
+![](https://db.tt/64d6hkBw)
 
 **step8: computing syllable category counts**
+![](https://db.tt/RC6nRsaH)
 
-**step9: comparing two syllable repertoires**
-
-**step10: comparing one against all syllable repertoires**
+**step9: comparing syllable repertoires**
+![](https://db.tt/qnMRHtAc)
