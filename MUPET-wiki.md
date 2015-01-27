@@ -33,8 +33,8 @@ The report will be shown in the Matlab command window.
 **step3: inspecting the syllables of a file**
 * Inspect the syllable content of the selected audio file.
 * Loop through the syllable content of the file.  
- * The figure will shown the sonogram and Gammatone filtered representation of the selected syllable.  
- * The text area will shown the syllable index and statistics in terms of frequency, time and intensity.
+ * The figure displays the sonogram and Gammatone filtered representation of the selected syllable.  
+ * The text area shows syllable index and statistics in terms of frequency, time and intensity.
 ![](https://db.tt/lxeGvvEh)
 
 ### Data sets
