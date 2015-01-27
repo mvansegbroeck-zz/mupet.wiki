@@ -2,15 +2,22 @@ Welcome to the MUPET wiki!
 
 This easy to follow manual will guide you through the different steps of working with MUPET.
 
+### Audio files
+
 **step1: selecting the audio files**
+* First you have to select a directory
 
 **step2: processing the files**
 
 **step3: inspecting the syllables of a file**
 
+### Data sets
+
 **step4: creating a data set**
 
 **step5: inspecting the acoustic and syllable statistics of the data set**
+
+### Syllable repertoires
 
 **step6: building a repertoire**
 
