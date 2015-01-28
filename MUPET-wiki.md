@@ -23,6 +23,7 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
 `experimentB/`  
 `|--recordingB1.wav`  
 `\--recordingB2.wav`  
+* If your computer is limited in working memory, it is advised to segment the audio files into smaller segments (in the order of 5 to 10 seconds).
 
 **step 1: selecting the audio files**
 * Select the directory where the audio files are stored. The corresponding path and audio files will be shown in the text field and list box.
