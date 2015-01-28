@@ -76,7 +76,7 @@ Once created, the repertoire will appear in the list box.
 ![](https://db.tt/vdyiDMu6)
 
 **step7: inspecting the repertoire**
-* Select a repertoire in the **Syllable repertoire** section.
+* Select a repertoire in the **Syllable Repertoires** section.
 * Show the selected repertoire.
 * Compute the syllable category counts.  
 Select the number of units of the meta-repertoire.  
