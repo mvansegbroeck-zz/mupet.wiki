@@ -36,6 +36,7 @@ This will segment the audio file in syllable segments, extract spectral features
 The report will be shown in the Matlab command window.
 
 **step 3: inspecting the syllables of a file**
+* Select and process an audio file from the **Audio files** section.
 * Inspect the syllable content of the selected audio file.
 * Loop through the syllable content of the file.  
  * The figure displays the sonogram and Gammatone filtered representation of the selected syllable.  
@@ -53,6 +54,7 @@ Once created, the data set will appear in the list box.
 ![](https://db.tt/d0y7SXK2)
 
 **step 5: inspecting the acoustic and syllable statistics of the data set**
+* Select a data set in the **Data sets** section.
 * Inspect and compare the data sets in terms of:
  * power spectral content
  * frequency bandwidth
@@ -74,6 +76,7 @@ Once created, the repertoire will appear in the list box.
 ![](https://db.tt/vdyiDMu6)
 
 **step7: inspecting the repertoire**
+* Select a repertoire in the **Syllable repertoire** section.
 * Show the selected repertoire.
 * Compute the syllable category counts.  
 Select the number of units of the meta-repertoire.  
