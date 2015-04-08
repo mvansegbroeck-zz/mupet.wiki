@@ -70,7 +70,7 @@ Once created, the data set will appear in the list box.
  * inter-syllable distance
 The report will be shown in the Matlab command window.  
 
-**step 7: Exporting the data set statistics **
+**step 7: Exporting the data set statistics**
 * By clicking on **export content**, a CSV file a CSV file _datasets/CSV/datasets_USV_profile_stats.csv_ will be generated. This CSV file lists the data set statistics of **step 7** summarized over all data sets.
 
 ![](https://db.tt/RC6nRsaH)
