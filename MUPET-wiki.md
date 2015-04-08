@@ -93,10 +93,16 @@ The meta-repertoire will be generated from all listed repertoires.
 
 ![](https://db.tt/64d6hkBw)
 
-**step9: comparing syllable repertoires**
+**step11: comparing syllable repertoires**
 * Select a base repertoire (A) and compare it against all listed repertoires based on best match.
 The similarity matrix will be shown, together with the base repertoire where the repertoire elements are sorted according to best match (y-axis of the similarity matrix)
 * Select a base repertoire (A) and compare it against all listed repertoires based on activity.
 The similarity scores will be shown in box plot representations.  
 
 ![](https://db.tt/qnMRHtAc)
+
+### Refinement steps
+
+**step12: Data set and repertoire refinement**
+* 
+* 
