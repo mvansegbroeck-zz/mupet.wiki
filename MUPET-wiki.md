@@ -43,7 +43,7 @@ This will segment the audio file in syllable segments, extract spectral features
 ![](https://db.tt/lxeGvvEh)
 
 **step 4: exporting the syllable statistics to a CSV file**
-* By clicking on **export stats** from the **Audio files** section, a CSV file will be generated in a CVS subfolder of the audio folder with the same name of the WAVE file. 
+* By clicking on **export stats** from the **Audio files** section, a CSV file will be generated in the _audio/directory_name/CSV_ folder with the same name of the WAVE file. 
 * The CSV file lists a complete overview of all syllables together with the statistics of each individual syllable.  
 
 
@@ -55,7 +55,7 @@ Once created, the data set will appear in the list box.
 * You can refresh the list, delete a selected data set or print the file content of a data set.  
 
 **step 6: exporting the data set content**
-* By clicking on **export content**, a CSV file will be generated in the > datasets>  folder
+* By clicking on **export content**, a CSV file will be generated in the _datasets/CSV_ folder
 ***
 atasets folder
 
