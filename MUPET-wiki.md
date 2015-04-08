@@ -13,7 +13,7 @@ Here you can find an easy to follow manual that will guide you step-by-step thro
 ### Audio files
 
 **step 0: preparing the audio**
-* Audio files should be formatted in Waveform Audio File Format (WAV) and ideally have a sampling frequency around 25 kHz.
+* Audio files should be formatted in Waveform Audio File Format (WAV) and ideally have a sampling frequency around 25 kHz. Audio files will be resampled to this frequency. Sampling frequencies below 9 kHz are not accepted. 
 * The directory structure of the audio data should be organized in terms of data sets or experiments.  
 For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav`, `recordingA3.wav`) belonging to dataset `experimentA`, and 2 recordings (`recordingB1.wav`, `recordingB2.wav`) belonging to `experimentB`, the directory structure should be as follows:  
 `experimentA/`  
@@ -32,8 +32,6 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
 **step 2: processing the files**
 * Process a single file or process all files at once.  
 This will segment the audio file in syllable segments, extract spectral features and compute acoustical information from the syllables. 
-* Print a file report of the selected audio file.  
-The report will be shown in the Matlab command window.
 
 **step 3: inspecting the syllables of a file**
 * Select and process an audio file from the **Audio files** section.
@@ -62,7 +60,6 @@ Once created, the data set will appear in the list box.
  * syllable rate
  * syllable duration
  * inter-syllable distance
-* Print a data set report of all data sets.  
 The report will be shown in the Matlab command window.  
 
 ![](https://db.tt/RC6nRsaH)
@@ -85,9 +82,9 @@ The meta-repertoire will be generated from all listed repertoires.
 ![](https://db.tt/64d6hkBw)
 
 **step9: comparing syllable repertoires**
-* Select and compare 2 repertoire (A and B).  
-Their similarity matrix and similarity score will be shown.
-* Select a repertoire (A) and compare it against all listed repertoires.  
-The similarity scores will be shown.  
+* Select a base repertoire (A) and compare it against all listed repertoires based on best match.
+The similarity matrix will be shown, together with the base repertoire where the repertoire elements are sorted according to best match (y-axis of the similarity matrix)
+* Select a base repertoire (A) and compare it against all listed repertoires based on activity.
+The similarity scores will be shown in box plot representations.  
 
 ![](https://db.tt/qnMRHtAc)
