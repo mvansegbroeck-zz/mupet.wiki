@@ -70,20 +70,21 @@ Once created, the data set will appear in the list box.
  * inter-syllable distance
 The report will be shown in the Matlab command window.  
 
-**step 7: Exporting the data set statistics**
+**step 8: Exporting the data set statistics**
 * By clicking on **export content**, a CSV file a CSV file _datasets/CSV/datasets_USV_profile_stats.csv_ will be generated. This CSV file lists the data set statistics of **step 7** summarized over all data sets.
 
 ![](https://db.tt/RC6nRsaH)
 
 ### Syllable repertoires
 
-**step6: building a repertoire**
+**step9: building a repertoire**
 * Build a repertoire. Select the desired number of syllable units first (default: 80).  
 Once created, the repertoire will appear in the list box.  
+* 
 
 ![](https://db.tt/vdyiDMu6)
 
-**step7: inspecting the repertoire**
+**step10: inspecting the repertoire**
 * Select a repertoire in the **Syllable Repertoires** section.
 * Show the selected repertoire.
 * Compute the syllable category counts.  
@@ -99,8 +100,3 @@ The similarity matrix will be shown, together with the base repertoire where the
 The similarity scores will be shown in box plot representations.  
 
 ![](https://db.tt/qnMRHtAc)
-
-### Exporting data to CSV
-
-**step10: Export to CSV files**
-* 
