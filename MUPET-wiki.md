@@ -40,14 +40,20 @@ This will segment the audio file in syllable segments, extract spectral features
  * The figure displays the sonogram and Gammatone filtered representation of the selected syllable.  
  * The text area shows syllable index and statistics in terms of frequency, time and intensity.  
 
+**step 4: exporting the syllable statistics to a CSV file
+* By clicking on **export stats**, a CSV file will be generated in a CVS subfolder of the audio folder with the same name of the WAVE file. 
+* The CSV file lists a complete overview of all syllables together with the statistics of each individual syllable.  
+
 ![](https://db.tt/lxeGvvEh)
 
 ### Data sets
 
-**step 4: creating a data set**
+**step 5: creating a data set**
 * Create a data set from the audio files. A name for the data set should be specified first.  
 Once created, the data set will appear in the list box.
 * You can refresh the list, delete a selected data set or print the file content of a data set.  
+
+**step 6: exporting the data set content**
 
 ![](https://db.tt/d0y7SXK2)
 
@@ -88,3 +94,8 @@ The similarity matrix will be shown, together with the base repertoire where the
 The similarity scores will be shown in box plot representations.  
 
 ![](https://db.tt/qnMRHtAc)
+
+### Exporting data to CSV
+
+**step10: Export to CSV files**
+* 
