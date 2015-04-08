@@ -80,7 +80,7 @@ The report will be shown in the Matlab command window.
 **step9: building a repertoire**
 * Build a repertoire. Select the desired number of syllable units first (default: 80).  
 Once created, the repertoire will appear in the list box.  
-* 
+* Repertoires can be exported into a CSV file in the _repertoire/CSV_ folder showing for each repertoire unit the number of calls in the data set.
 
 ![](https://db.tt/vdyiDMu6)
 
