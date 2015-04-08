@@ -106,3 +106,5 @@ The similarity scores will be shown in box plot representations.
 **step12: Data set and repertoire refinement**
 * 
 * 
+
+![](https://db.tt/Osy8M4sF)
