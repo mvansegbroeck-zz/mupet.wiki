@@ -104,7 +104,9 @@ The similarity scores will be shown in box plot representations.
 ### Refinement steps
 
 **step12: Data set and repertoire refinement**
-* 
-* 
+* After a repertoire is build for a given data set, the user has the option to refine it. Refining means removing unwanted syllables from the repertoire. The repertoire will be updated (denoted with a '+' sign in the name). 
+* After the repertoire refinement step, the data set is also updated (denoted with a '+' sign in the name). Data set refinement involves the removal of all syllables that were clustered into the unwanted repertoire unit.
+* The user is advised to inspect and export the data set statistics from the updated data set.
+* After clicking on **process file**, the syllable inspector will only show the syllables that were retained after the refinement step.  
 
 ![](https://db.tt/Osy8M4sF)
