@@ -43,7 +43,7 @@ This will segment the audio file in syllable segments, extract spectral features
 ![](https://db.tt/lxeGvvEh)
 
 **step 4: exporting the syllable statistics to a CSV file**
-* By clicking on **export stats** from the **Audio files** section, a CSV file will be generated in the _audio/directory_name/CSV_ folder with the same name of the WAVE file. 
+* By clicking on **export stats** from the **Audio files** section, a CSV file will be generated in the _audio/<audio_directory_name>/CSV_ folder with the same name of the WAVE file. 
 * The CSV file lists a complete overview of all syllables together with the statistics of each individual syllable.  
 
 
@@ -54,14 +54,12 @@ This will segment the audio file in syllable segments, extract spectral features
 Once created, the data set will appear in the list box.
 * You can refresh the list, delete a selected data set or print the file content of a data set.  
 
-**step 6: exporting the data set content**
-* By clicking on **export content**, a CSV file will be generated in the _datasets/CSV_ folder
-***
-atasets folder
-
 ![](https://db.tt/d0y7SXK2)
 
-**step 5: inspecting the acoustic and syllable statistics of the data set**
+**step 6: exporting the data set content**
+* By clicking on **export content**, a CSV file _datasets/CSV/datasets_file_content.csv_ will be generated. This CSV file lists the audio files contained by each data set.
+
+**step 7: inspecting the acoustic and syllable statistics of the data set**
 * Select a data set in the **Data sets** section.
 * Inspect and compare the data sets in terms of:
  * power spectral content
@@ -71,6 +69,9 @@ atasets folder
  * syllable duration
  * inter-syllable distance
 The report will be shown in the Matlab command window.  
+
+**step 7: Exporting the data set statistics **
+* By clicking on **export content**, a CSV file a CSV file _datasets/CSV/datasets_USV_profile_stats.csv_ will be generated. This CSV file lists the data set statistics of **step 7** summarized over all data sets.
 
 ![](https://db.tt/RC6nRsaH)
 
