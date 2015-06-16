@@ -108,18 +108,19 @@ The similarity scores will be shown in box plot representations.
 ### Refinement steps
 
 **step12: Modifying the configuration parameters**
-* MUPET allows the user to change parameters with respect to the syllable extraction and selection. These parameters are:  
-  * _noise-reduction_: parameter value between 0 and 10, lower (higher) parameter value for less (more) noise reduction.  
+* MUPET allows the user to change parameters with respect to the syllable extraction and selection.  
+Those parameters are:  
+  * `noise-reduction`: parameter value between 0 and 10, lower (higher) parameter value for less (more) noise reduction.  
 
-  * <minimum-syllable-duration>: value in milliseconds, syllables with shorter duration will be ignored.  
+  * `minimum-syllable-duration`: value in milliseconds, syllables with shorter duration will be ignored.  
 
-  * _maximum-syllable-duration_: value in milliseconds, syllables with longer duration (up to 200ms) will be ignored.  
+  * `maximum-syllable-duration`: value in milliseconds, syllables with longer duration (up to 200ms) will be ignored.  
 
-  * _minimum-syllable-total-energy_: value in dB, syllables with less total energy will be ignored.  
+  * `minimum-syllable-total-energy`: value in dB, syllables with less total energy will be ignored.  
 
-  * _minimum-syllable-peak-amplitude_: value in dB, syllables with smaller peak amplitude energy will be ignored.  
+  * `minimum-syllable-peak-amplitude`: value in dB, syllables with smaller peak amplitude energy will be ignored.  
 
-  * _minimum-syllable-distance_: value in milliseconds, syllable (fragments) that succeed in time smaller than this value will be merged into a single syllable.
+  * `minimum-syllable-distance`: value in milliseconds, syllable (fragments) that succeed in time smaller than this value will be merged into a single syllable.
 
 **step13: Data set and repertoire refinement**
 * After a repertoire is build for a given data set, the user has the option to refine it. A text box window will display in which the user can provide the unwanted repertoire units to be removed from the repertoire. The repertoire will be updated (denoted with a '+' sign in the name). 
