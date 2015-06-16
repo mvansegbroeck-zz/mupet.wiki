@@ -111,7 +111,7 @@ The similarity scores will be shown in box plot representations.
 * MUPET allows the user to change parameters with respect to the syllable extraction and selection. These parameters are:  
   * _noise-reduction_: parameter value between 0 and 10, lower (higher) parameter value for less (more) noise reduction.  
 
-  * _minimum-syllable-duration_: value in milliseconds, syllables with shorter duration will be ignored.  
+  * <minimum-syllable-duration>: value in milliseconds, syllables with shorter duration will be ignored.  
 
   * _maximum-syllable-duration_: value in milliseconds, syllables with longer duration (up to 200ms) will be ignored.  
 
