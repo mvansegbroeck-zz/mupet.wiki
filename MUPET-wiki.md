@@ -47,7 +47,7 @@ The processing step involves segmentation of the audio file in syllable segments
 ![](https://db.tt/lxeGvvEh)
 
 **step 4: exporting the syllable statistics to a CSV file**
-* By clicking on **export stats** from the **Audio files** section, a CSV file will be generated in the _audio/<audio directory name>/CSV_ folder with the same name of the WAVE file. 
+* By clicking on **export stats** from the **Audio files** section, a CSV file will be generated in the <audio/<audio directory name>/CSV> folder with the same name of the WAVE file. 
 * The CSV file lists a complete overview of all syllables together with the statistics of each individual syllable.  
 
 
