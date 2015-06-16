@@ -109,12 +109,12 @@ The similarity scores will be shown in box plot representations.
 
 **step12: Modifying the configuration parameters**
 * MUPET allows the user to change parameters with respect to the syllable extraction and selection. These parameters are:  
-* * noise-reduction,5.0
-* * minimum-syllable-duration,8.0
-* * maximum-syllable-duration,200.0
-* * minimum-syllable-total-energy,-15.0
-* * minimum-syllable-peak-amplitude,-25.0
-* * minimum-syllable-distance,5.0
+  * noise-reduction,5.0
+  * minimum-syllable-duration,8.0
+  * maximum-syllable-duration,200.0
+  * minimum-syllable-total-energy,-15.0
+  * minimum-syllable-peak-amplitude,-25.0
+  * minimum-syllable-distance,5.0
 
 **step13: Data set and repertoire refinement**
 * After a repertoire is build for a given data set, the user has the option to refine it. A text box window will display in which the user can provide the unwanted repertoire units to be removed from the repertoire. The repertoire will be updated (denoted with a '+' sign in the name). 
