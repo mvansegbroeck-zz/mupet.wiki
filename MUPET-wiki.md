@@ -34,7 +34,7 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
 The processing step involves segmentation of the audio file in syllable segments, extracting spectral features and compute acoustical and statistical information from the syllables. 
 * By selecting a file and by clicking on **ignore file**, the file will be disregarded from the processing and subsequent dataset creation.
 * Each time a file is processed, MUPET stores the syllable content (.mat file) in the `audio/<audio directory name>/<filename>.mat`. All temporary files can be cleaned up by clicking on **process restart**.
-* The user can change the default settings for processing the files by clicking on **edit settings** and modify the CSV file _config.csv_. Make sure to save the file and to click on **load settings** in order for the changes to be applied in subsequent processing. Each file that was previously processed with a different configuration setting will be recomputed.  See **step 12**, for more details on the configuration parameters.
+* The user can change the default settings for processing the files by clicking on **edit settings** and modify the CSV file _config.csv_. Make sure to save the file and to click on **load settings** in order for the changes to be applied in subsequent processing. Each file that was previously processed with a different configuration setting will be recomputed.  See **step12: Modifying the configuration parameters**, for more details on the configuration parameters.
 
 
 **step 3: inspecting the syllables of a file**
@@ -89,7 +89,7 @@ Once created, the repertoire will appear in the list box.
 ![](https://db.tt/vdyiDMu6)
 
 **step10: inspecting the repertoire**
-* Select a repertoire in the **Syllable Repertoires** section.
+* Select a repertoire in the section **step13: Data set and repertoire refinement**.
 * Show the selected repertoire.
 * Compute the syllable category counts.  
 Select the number of units of the meta-repertoire.  
