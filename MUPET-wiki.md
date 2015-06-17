@@ -29,6 +29,7 @@ Alternatively, MUPET also allows you to ignore files in a directory (see **step2
 
 **step 1: selecting the audio files**
 * Select the directory where the audio files are stored. The corresponding path and audio files will be shown in the text field and list box.
+
 ![](https://db.tt/vskeEUcN)
 
 **step 2: processing the files**
@@ -50,7 +51,7 @@ The processing step involves segmentation of the audio file in syllable segments
 
 **step 4: exporting the syllable statistics to a CSV file**
 * By clicking on **export stats** from the **Audio files** section, a CSV file will be generated, e.g. `audio/experimentA/CSV/recordingA1.csv`. 
-* The CSV file lists a complete overview of all syllables together with the statistics of each individual syllable.  
+* The CSV file lists a complete overview of all syllables extracted, including time stamps and acoustically related statistics of each individual syllable.  
 
 
 ### Data sets
@@ -58,12 +59,12 @@ The processing step involves segmentation of the audio file in syllable segments
 **step 5: creating a data set**
 * Create a data set from the audio files. A name for the data set should be specified first.  
 Once created, the data set will appear in the list box.
-* You can refresh the list, delete a selected data set or print the file content of a data set.  
+* You can refresh the list, delete a selected data set or print the file content of a dataset.  
 
 ![](https://db.tt/d0y7SXK2)
 
 **step 6: exporting the data set content**
-* By clicking on **export content**, a CSV file _datasets/CSV/datasets_file_content.csv_ will be generated. This CSV file lists the audio files contained by each data set.
+* By clicking on **export content**, a CSV file 'datasets/CSV/datasets_file_content.csv' will be generated. This CSV file lists the audio files contained by each data set.
 
 **step 7: inspecting the acoustic and syllable statistics of the data set**
 * Select a data set in the **Data sets** section.
