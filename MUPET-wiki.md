@@ -37,8 +37,7 @@ Alternatively, MUPET also allows you to ignore files in a directory (see **step2
 The processing step involves segmentation of the audio file in syllable segments, extracting spectral features and compute acoustical and statistical information from the syllables. 
 * Each time a file is processed, MUPET stores the syllable content in .mat file, e.g. `audio/experimentA/recordingA1.mat`. All temporary files can be cleaned up by clicking on **process restart**.
 * By selecting a file and by clicking on **ignore file**, files can be disregarded from the processing and subsequent dataset creation.
-* The user can change the default settings for processing the files by clicking on **edit settings** and modify the CSV file _config.csv_. Make sure to save the file and to click on **load settings** in order for the changes to have effect in subsequent processing. Each file that was previously processed with a different configuration setting will be recomputed.  See **step12: Modifying the configuration parameters**, for more details on the configuration parameters.
-
+* The user can change the default settings for processing the files by clicking on **edit settings** and modify the CSV file _config.csv_. Make sure to save the file and to click on **load settings** in order for the changes to have effect in subsequent processing. Each file that was previously processed with a different configuration setting will be recomputed.  See **step11: Modifying the configuration parameters**, for more details on the configuration parameters.
 
 **step 3: inspecting the syllables of a file**
 * Select and process an audio file from the **Audio files** section.
@@ -75,23 +74,20 @@ Once created, the data set will appear in the list box.
  * syllable rate
  * syllable duration
  * inter-syllable distance  
-* All the above datasets statistics can be exported into the CSV file `datasets/CSV/datasets_USV_profile_stats.csv` 
-
-**step 8: Exporting the data set statistics**
-* By clicking on **export content**, a CSV file a CSV file _datasets/CSV/datasets_USV_profile_stats.csv_ will be generated. This CSV file lists the data set statistics of **step 7** summarized over all data sets.
+* By clicking on **export content**, the CSV file `datasets/CSV/datasets_USV_profile_stats.csv` is generated that lists all the above datasets statistics. 
 
 ![](https://db.tt/RC6nRsaH)
 
 ### Syllable repertoires
 
-**step9: building a repertoire**
+**step8: building a repertoire**
 * Build a repertoire. Select the desired number of syllable units first (default: 80).  
 Once created, the repertoire will appear in the list box.  
 * Repertoires can be exported into a CSV file in the _repertoire/CSV_ folder showing for each repertoire unit the number of calls in the data set.
 
 ![](https://db.tt/vdyiDMu6)
 
-**step10: inspecting the repertoire**
+**step9: inspecting the repertoire**
 * Select a repertoire in the section **step13: Data set and repertoire refinement**.
 * Show the selected repertoire.
 * Compute the syllable category counts.  
@@ -100,7 +96,7 @@ The meta-repertoire will be generated from all listed repertoires.
 
 ![](https://db.tt/64d6hkBw)
 
-**step11: comparing syllable repertoires**
+**step10: comparing syllable repertoires**
 * Select a base repertoire (A) and compare it against all listed repertoires based on best match.
 The similarity matrix will be shown, together with the base repertoire where the repertoire elements are sorted according to best match (y-axis of the similarity matrix)
 * Select a base repertoire (A) and compare it against all listed repertoires based on activity.
@@ -110,7 +106,7 @@ The similarity scores will be shown in box plot representations.
 
 ### Refinement steps
 
-**step12: Modifying the configuration parameters**
+**step11: Modifying the configuration parameters**
 * MUPET allows the user to change parameters with respect to the syllable extraction and selection.  
 Those parameters are:  
   * `noise-reduction`: parameter value between 0 and 10, lower (higher) parameter value for less (more) noise reduction.  
@@ -125,7 +121,7 @@ Those parameters are:
 
   * `minimum-syllable-distance`: value in milliseconds, syllable (fragments) that succeed in time smaller than this value will be merged into a single syllable.
 
-**step13: Data set and repertoire refinement**
+**step12: Data set and repertoire refinement**
 * After a repertoire is build for a given data set, the user has the option to refine it. A text box window will display in which the user can provide the unwanted repertoire units to be removed from the repertoire. The repertoire will be updated (denoted with a '+' sign in the name). 
 * After the repertoire refinement step, the data set is also updated (denoted with a '+' sign in the name). Data set refinement involves the removal of all syllables that were clustered into the unwanted repertoire unit.
 * The user is advised to inspect and export the data set statistics from the updated data set.
