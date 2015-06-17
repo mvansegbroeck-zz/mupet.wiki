@@ -23,9 +23,9 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
   `experimentB/`  
     `|--recordingB1.wav`  
     `\--recordingB2.wav`  
-Alternatively, MUPET also allows you to ignore files in a directory (see **step2***). This way you can create datasets and build repertoires from subsets of files belonging to the same directory. 
+Alternatively, MUPET also allows you to ignore files in a directory (see **step2**). This way you can create datasets and build repertoires from subsets of files belonging to the same directory. 
 * MUPET automatically create folders to stores processed files, datasets and repertoires. Make sure to have sufficient disk space on the disk where MUPET is installed. 
-* It is advised to run MUPET on a computer with sufficient memory space (RAM > 4 Gb), although this does not critically affects the performance.
+* It is advisable to run MUPET on a computer with sufficient memory space (RAM > 4 Gb), although this does not critically affects the performance.
 
 **step 1: selecting the audio files**
 * Select the directory where the audio files are stored. The corresponding path and audio files will be shown in the text field and list box.
@@ -34,8 +34,8 @@ Alternatively, MUPET also allows you to ignore files in a directory (see **step2
 **step 2: processing the files**
 * Process a single file by selecting a file and clicking on **process file**. Alternatively, all files can be processed at once by clicking on **process all**.  
 The processing step involves segmentation of the audio file in syllable segments, extracting spectral features and compute acoustical and statistical information from the syllables. 
-* By selecting a file and by clicking on **ignore file**, the file will be disregarded from the processing and subsequent dataset creation.
 * Each time a file is processed, MUPET stores the syllable content (.mat file) in the `audio/<audio directory name>/<filename>.mat`. All temporary files can be cleaned up by clicking on **process restart**.
+* By selecting a file and by clicking on **ignore file**, files can be disregarded from the processing and subsequent dataset creation.
 * The user can change the default settings for processing the files by clicking on **edit settings** and modify the CSV file _config.csv_. Make sure to save the file and to click on **load settings** in order for the changes to be applied in subsequent processing. Each file that was previously processed with a different configuration setting will be recomputed.  See **step12: Modifying the configuration parameters**, for more details on the configuration parameters.
 
 
