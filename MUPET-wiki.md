@@ -34,7 +34,7 @@ Alternatively, MUPET also allows you to ignore files in a directory (see **step2
 **step 2: processing the files**
 * Process a single file by selecting a file and clicking on **process file**. Alternatively, all files can be processed at once by clicking on **process all**.  
 The processing step involves segmentation of the audio file in syllable segments, extracting spectral features and compute acoustical and statistical information from the syllables. 
-* Each time a file is processed, MUPET stores the syllable content (.mat file) in the `audio/<audio directory name>/<filename>.mat`. All temporary files can be cleaned up by clicking on **process restart**.
+* Each time a file is processed, MUPET stores the syllable content in .mat file, e.g. `audio/experimentA/recordingA1.mat`. All temporary files can be cleaned up by clicking on **process restart**.
 * By selecting a file and by clicking on **ignore file**, files can be disregarded from the processing and subsequent dataset creation.
 * The user can change the default settings for processing the files by clicking on **edit settings** and modify the CSV file _config.csv_. Make sure to save the file and to click on **load settings** in order for the changes to have effect in subsequent processing. Each file that was previously processed with a different configuration setting will be recomputed.  See **step12: Modifying the configuration parameters**, for more details on the configuration parameters.
 
@@ -49,7 +49,7 @@ The processing step involves segmentation of the audio file in syllable segments
 ![](https://db.tt/lxeGvvEh)
 
 **step 4: exporting the syllable statistics to a CSV file**
-* By clicking on **export stats** from the **Audio files** section, a CSV file will be generated in the `audio/<audio directory name>/CSV` folder with the same name of the WAVE file. 
+* By clicking on **export stats** from the **Audio files** section, a CSV file will be generated, e.g. `audio/experimentA/CSV/recordingA1.csv`. 
 * The CSV file lists a complete overview of all syllables together with the statistics of each individual syllable.  
 
 
