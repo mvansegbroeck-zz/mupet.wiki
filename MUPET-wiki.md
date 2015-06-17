@@ -6,7 +6,7 @@ Here you can find an easy to follow manual that will guide you step-by-step thro
 
 1. To run MUPET on your computer you need to have Matlab installed first. 
 1. Download MUPET from: 
- 1. **Download ZIP** link on [the MUPET github page](https://github.com/mvansegbroeck/mupet), or
+ 1. **Download ZIP** link on [the MUPET github page](`https://github.com/mvansegbroeck/mupet`), or
  1. git clone https://github.com/mvansegbroeck/mupet.git
 1. Open Matlab, go to the installed directory and type > mupet
 
@@ -64,7 +64,7 @@ Once created, the data set will appear in the list box.
 ![](https://db.tt/d0y7SXK2)
 
 **step 6: exporting the data set content**
-* By clicking on **export content**, a CSV file 'datasets/CSV/datasets_file_content.csv' will be generated. This CSV file lists the audio files contained by each data set.
+* By clicking on **export content**, a CSV file `datasets/CSV/datasets_file_content.csv` will be generated. This CSV file lists the audio files contained by each data set.
 
 **step 7: inspecting the acoustic and syllable statistics of the data set**
 * Select a data set in the **Data sets** section.
