@@ -74,8 +74,8 @@ Once created, the data set will appear in the list box.
  * vocalization time
  * syllable rate
  * syllable duration
- * inter-syllable distance
-The report will be shown in the Matlab command window.  
+ * inter-syllable distance  
+* All the above datasets statistics can be exported into the CSV file `datasets/CSV/datasets_USV_profile_stats.csv` 
 
 **step 8: Exporting the data set statistics**
 * By clicking on **export content**, a CSV file a CSV file _datasets/CSV/datasets_USV_profile_stats.csv_ will be generated. This CSV file lists the data set statistics of **step 7** summarized over all data sets.
