@@ -36,7 +36,7 @@ Alternatively, MUPET also allows you to ignore files in a directory (see **step2
 The processing step involves segmentation of the audio file in syllable segments, extracting spectral features and compute acoustical and statistical information from the syllables. 
 * Each time a file is processed, MUPET stores the syllable content (.mat file) in the `audio/<audio directory name>/<filename>.mat`. All temporary files can be cleaned up by clicking on **process restart**.
 * By selecting a file and by clicking on **ignore file**, files can be disregarded from the processing and subsequent dataset creation.
-* The user can change the default settings for processing the files by clicking on **edit settings** and modify the CSV file _config.csv_. Make sure to save the file and to click on **load settings** in order for the changes to be applied in subsequent processing. Each file that was previously processed with a different configuration setting will be recomputed.  See **step12: Modifying the configuration parameters**, for more details on the configuration parameters.
+* The user can change the default settings for processing the files by clicking on **edit settings** and modify the CSV file _config.csv_. Make sure to save the file and to click on **load settings** in order for the changes to have effect in subsequent processing. Each file that was previously processed with a different configuration setting will be recomputed.  See **step12: Modifying the configuration parameters**, for more details on the configuration parameters.
 
 
 **step 3: inspecting the syllables of a file**
