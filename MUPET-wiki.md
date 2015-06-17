@@ -13,9 +13,9 @@ Here you can find an easy to follow manual that will guide you step-by-step thro
 ### Audio files
 
 **step 0: preparing the audio**
-* Audio files should be formatted in Waveform Audio File Format (WAV) and ideally have a sampling frequency around 25 kHz. Audio files will be resampled to this frequency. Sampling frequencies below 9 kHz are not accepted. 
-* The directory structure of the audio data should be organized in terms of data sets or experiments.  
-For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav`, `recordingA3.wav`) belonging to dataset `experimentA`, and 2 recordings (`recordingB1.wav`, `recordingB2.wav`) belonging to `experimentB`, the directory structure should be as follows:  
+* Audio files should be formatted in Waveform Audio File Format (WAV) and ideally have a sampling frequency around 250 kHz to cover the ultrasonic frequency range. Audio files will be resampled to this frequency. Sampling frequencies below 90 kHz are not accepted. 
+* The directory structure of the audio data should be organized by the user such that it reflects the data sets for analysis by MUPET.  
+For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav`, `recordingA3.wav`) belonging to dataset `experimentA`, and 2 recordings (`recordingB1.wav`, `recordingB2.wav`) belonging to `experimentB`, the directory structure should be organized as follows:  
 `experimentA/`  
 `|--recordingA1.wav`  
 `|--recordingA2.wav`  
@@ -23,7 +23,9 @@ For example, if you have 3 audio recordings (`recordingA1.wav`, `recordingA2.wav
 `experimentB/`  
 `|--recordingB1.wav`  
 `\--recordingB2.wav`  
-* If your computer is limited in memory space (RAM < 8 Gb), it is advised to segment the audio files into smaller segments (typically in the order of 5 to 10 seconds).
+Alternatively, MUPET also allows you to ignore files in a directory (see **step2***). This way you can create datasets and build repertoires from subsets of files belonging to the same directory. 
+* MUPET automatically create folders to stores processed files, datasets and repertoires. Make sure to have sufficient disk space on the disk where MUPET is installed. 
+* It is advised to run MUPET on a computer with sufficient memory space (RAM > 4 Gb), although this does not critically affects the performance.
 
 **step 1: selecting the audio files**
 * Select the directory where the audio files are stored. The corresponding path and audio files will be shown in the text field and list box.
