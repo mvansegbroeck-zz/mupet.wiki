@@ -33,7 +33,7 @@ Alternatively, MUPET also allows you to ignore files in a directory (see **step2
 **step 1: selecting the audio files**
 * Select the directory where the audio files are stored. The corresponding path and audio files will be shown in the text field and list box.
 
-![](https://db.tt/vskeEUcN)
+![](http://mvansegbroeck.com/mupet/fig1.png)
 
 **step 2: processing the files**
 * Process a single file by selecting a file and clicking on **process file**. Alternatively, all files can be processed at once by clicking on **process all**.  
@@ -49,7 +49,7 @@ The processing step involves segmentation of the audio file in syllable segments
  * The figure displays the sonogram and Gammatone filtered representation of the selected syllable.  
  * The text area shows syllable index and statistics in terms of frequency, time and intensity.  
 
-![](https://db.tt/lxeGvvEh)
+![](http://mvansegbroeck.com/mupet/fig2.png)
 
 **step 4: exporting the syllable statistics to a CSV file**
 * By clicking on **export stats** from the **Audio files** section, a CSV file will be generated, e.g. `audio/experimentA/CSV/recordingA1.csv`. 
@@ -63,7 +63,7 @@ The processing step involves segmentation of the audio file in syllable segments
 Once created, the data set will appear in the list box.
 * You can refresh the list, delete a selected data set or print the file content of a dataset.  
 
-![](https://db.tt/d0y7SXK2)
+![](http://mvansegbroeck.com/mupet/fig3.png)
 
 **step 6: exporting the data set content**
 * By clicking on **export content**, a CSV file `datasets/CSV/datasets_file_content.csv` will be generated. This CSV file lists the audio files contained by each data set.
@@ -79,7 +79,7 @@ Once created, the data set will appear in the list box.
  * inter-syllable distance  
 * By clicking on **export content**, the CSV file `datasets/CSV/datasets_USV_profile_stats.csv` is generated that lists all the above datasets statistics. 
 
-![](https://db.tt/RC6nRsaH)
+![](http://mvansegbroeck.com/mupet/fig4.png)
 
 ### Syllable repertoires
 
@@ -88,7 +88,7 @@ Once created, the data set will appear in the list box.
 Once created, the repertoire will appear in the list box.  
 * Repertoires can be exported into a CSV file in the _repertoire/CSV_ folder showing for each repertoire unit the number of calls in the data set.
 
-![](https://db.tt/vdyiDMu6)
+![](http://mvansegbroeck.com/mupet/fig5.png)
 
 **step9: inspecting the repertoire**
 * Select a repertoire in the section **step13: Data set and repertoire refinement**.
@@ -97,7 +97,7 @@ Once created, the repertoire will appear in the list box.
 Select the number of units of the meta-repertoire.  
 The meta-repertoire will be generated from all listed repertoires.  
 
-![](https://db.tt/64d6hkBw)
+![](http://mvansegbroeck.com/mupet/fig6.png)
 
 **step10: comparing syllable repertoires**
 * Select a base repertoire (A) and compare it against all listed repertoires based on best match.
@@ -105,7 +105,7 @@ The similarity matrix will be shown, together with the base repertoire where the
 * Select a base repertoire (A) and compare it against all listed repertoires based on activity.
 The similarity scores will be shown in box plot representations.  
 
-![](https://db.tt/qnMRHtAc)
+![](http://mvansegbroeck.com/mupet/fig7.png)
 
 ### Refinement steps
 
@@ -130,4 +130,4 @@ Those parameters are:
 * The user is advised to inspect and export the data set statistics from the updated data set.
 * After clicking on **process file**, the syllable inspector will only show the syllables that were retained after the refinement step.  
 
-![](https://db.tt/Osy8M4sF)
+![](http://mvansegbroeck.com/mupet/fig8.png)
