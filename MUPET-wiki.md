@@ -33,7 +33,7 @@ Alternatively, MUPET also allows you to ignore files in a directory (see **step2
 **step 1: selecting the audio files**
 * Select the directory where the audio files are stored. The corresponding path and audio files will be shown in the text field and list box.
 
-![](https://drive.google.com/open?id=0BxYa7ak0w3lvRW9MNWhJNGVpMlk)
+![](http://mvansegb.webfactional.com/figures/fig1.png)
 
 **step 2: processing the files**
 * Process a single file by selecting a file and clicking on **process file**. Alternatively, all files can be processed at once by clicking on **process all**.  
