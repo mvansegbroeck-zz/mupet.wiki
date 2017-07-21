@@ -10,7 +10,7 @@ Here you can find an easy to follow manual that will guide you step-by-step thro
  1. git clone https://github.com/mvansegbroeck/mupet.git
 1. Open Matlab, go to the installed directory and type > mupet
 1. Try out MUPET with sample USV data files
- 1. [20 sample C57BL/6 wave files](http://sail.usc.edu/data/mupet/Sample_C57_USV_files.tar.gz) (2.6 GB) 
+ 1. [20 sample C57BL/6 wave files](http://sail.usc.edu/mupet/data/mupet/Sample_C57_USV_files.tar.gz) (2.6 GB) 
  1. [20 sample DBA/2 wave files](http://sail.usc.edu/data/mupet/Sample_DBA_USV_Files.tar.gz) (2.7 GB)
 
 ### Audio files
