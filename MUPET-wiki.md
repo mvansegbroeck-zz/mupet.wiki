@@ -13,8 +13,12 @@ Here you can find an easy to follow manual that will guide you step-by-step thro
  1. [20 sample C57BL/6 wave files](http://sail.usc.edu/mupet/Sample_C57_USV_Files.tar.gz) (2.6 GB) 
  1. [20 sample DBA/2 wave files](http://sail.usc.edu/mupet/Sample_DBA_USV_Files.tar.gz) (2.7 GB)
 
-### Audio files
+###Choosing Your Workspace:
+With the community accepting MUPET actively for their analysis, the developers decided to add a feature/notion of the workspace that let's more than one researcher use MUPET on the same machine. As a pre-step, the MUPET user needs to select a folder (anywhere on the machine) that shall hold all the files of his/her analysis. We can also state that this allows the user to continue his "session" off from where he/she left off previously. If another user wants to use MUPET on the same machine. they just switch their workspace folder using the "Select Workspace Folder" button and the previous user's work remains intact, unlike previous versions of MUPET. 
 
+NOTE: Please select the workspace before beginning your analysis, this is a mandatory step to use MUPET and subsequent features will not work in the abscence of this folder. 
+
+### Audio files
 **step 0: preparing the audio**
 * Audio files should be formatted in Waveform Audio File Format (WAV) and ideally have a sampling frequency around 250 kHz to cover the ultrasonic frequency range. Audio files will be resampled to this frequency. Sampling frequencies below 90 kHz are not accepted. 
 * The directory structure of the audio data should be organized by the user such that it reflects the data sets for analysis by MUPET.  
