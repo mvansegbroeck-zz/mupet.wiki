@@ -128,6 +128,16 @@ Those parameters are:
 
   * `minimum-syllable-distance`: value in milliseconds, syllable (fragments) that succeed in time smaller than this value will be merged into a single syllable.
 
+  * `sample-frequency`: value in Hertz, this is the desired sampling frequency in which MUPET will process the audio files. If different than the sampling frequency of the files, MUPET will up/down sample to this frequency. 
+
+  * `minimum-usv-frequency`: value in Hertz, lower bound of the frequency spectrum for syllable extraction. 
+
+  * `maximum-usv-frequency`: value in Hertz, upper bound of the frequency spectrum for syllable extraction. This value should be smaller than `sample-frequency/2`
+
+  * `number-filterbank-filters`: integer value, number of filters to be used in the filterbank.
+
+  * `filterbank-type`: value is either 0 (non-linear filterbank) or 1 (linear filterbank), frequency warping between the Fourier frequency spectrum and center frequencies of the filterbank filters.
+
 **step12: Data set and repertoire refinement**
 * After a repertoire is build for a given data set, the user has the option to refine it. A text box window will display in which the user can provide the unwanted repertoire units to be removed from the repertoire. The repertoire will be updated (denoted with a '+' sign in the name). 
 * After the repertoire refinement step, the data set is also updated (denoted with a '+' sign in the name). Data set refinement involves the removal of all syllables that were clustered into the unwanted repertoire unit.
